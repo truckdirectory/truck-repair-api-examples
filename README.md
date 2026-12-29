@@ -1,6 +1,6 @@
 # Truck Repair Directory API and MCP examples
 
-Free, no API key. Attribution link to https://truckrepairdirectory.com/ required. Full docs: [truckrepairdirectory.com/developers](https://truckrepairdirectory.com/developers/).
+Free, no API key. Attribution link to https://truckrepairdirectory.com/ required. Full docs: [truckrepairdirectory.com/developers](https://truckrepairdirectory.com/developers/). OpenAPI 3.1 spec: [api/v1/openapi.json](https://truckrepairdirectory.com/api/v1/openapi.json). Listings now include `from_our_calls` (truck work confirmed on a call, night answer month, rate ranges quoted to our dispatch) where we have it.
 
 ## REST API
 
