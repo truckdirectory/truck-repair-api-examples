@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "truck-repair-directory": { "url": "https://truckrepairdirectory.com/mcp" },
+    "find-trucks-service": { "url": "https://findtrucksservice.com/mcp" },
+    "mts-truck-service": { "url": "https://mtstruckservice.com/mcp" }
+  }
+}
