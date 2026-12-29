@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/truckdirectory/truck-repair-api-examples/spec/provenance-schema.json",
+  "title": "Truck Repair Directory - where a listing fact came from",
+  "description": "Every rate, service or hours fact shown on a listing carries its source and the month it was last checked. Facts from our own calls with the business rank above facts copied from a website.",
+  "type": "object",
+  "required": ["source", "last_verified"],
+  "properties": {
+    "source": {
+      "type": "string",
+      "enum": ["dispatch_job", "call", "verify_call", "vendor_text", "owner_edit", "website"],
+      "description": "dispatch_job = the business was dispatched on a real breakdown job by MTS dispatch; call = recorded phone call between the business and MTS dispatch; verify_call = automated listing-verification call; vendor_text = text message from the business; owner_edit = the verified owner changed it; website = taken from the business's own website"
+    },
+    "last_verified": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$", "description": "Year and month, e.g. 2026-12" },
+    "quotes": { "type": "integer", "minimum": 1, "description": "How many separate quotes a rate range is built from" },
+    "works_on_trucks": { "type": ["boolean", "null"], "description": "Answer to 'do you work on semi trucks or trailers?' on a call; null = not asked yet" },
+    "tow_only": { "type": "boolean", "description": "Business does towing only, no mechanical repair" },
+    "answered_at_night": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}$", "description": "Month the business last answered one of our calls at night" }
+  }
+}
