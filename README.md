@@ -62,6 +62,9 @@ Example questions to ask an assistant once it is connected:
 ## Data spec
 [spec/](spec/): where each listing fact came from (provenance) and how rate ranges are published as schema.org `UnitPriceSpecification`.
 
+## Benchmark
+[benchmarks/corridor_test.py](benchmarks/corridor_test.py): live test that a rural I-80 exit in Wyoming returns mechanics working along the interstate ("Dispatches from"), with a city exit as control.
+
 ## Related
 [Breakdown Guide app](https://github.com/truckdirectory/breakdown-guide-app) · [Open data](https://github.com/truckdirectory/commercial-truck-breakdown-guide) · [Calls study](https://github.com/truckdirectory/truck-breakdown-calls-study)
 
