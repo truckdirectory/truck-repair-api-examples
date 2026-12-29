@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "AutoRepair",
-  "name": "Example Mobile Truck Repair",
+  "name": "Example Mobile Truck Repair (format example, not a real business)",
   "makesOffer": [
     {
       "@type": "Offer",
@@ -13,10 +13,10 @@
         "@type": "UnitPriceSpecification",
         "priceCurrency": "USD",
         "unitCode": "HUR",
-        "validFrom": "2026-12-28",
-        "price": 175
+        "validFrom": "YYYY-MM-DD (the date the business said it)",
+        "price": null
       },
-      "description": "said by the business to MTS dispatch on a call or in a text - confirm the final price before work starts"
+      "description": "price is the exact number the business itself said, per hour; left empty when the business gave no rate"
     },
     {
       "@type": "Offer",
@@ -27,10 +27,10 @@
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
         "priceCurrency": "USD",
-        "validFrom": "2026-12-28",
-        "price": 75
+        "validFrom": "YYYY-MM-DD (the date the business said it)",
+        "price": null
       },
-      "description": "said by the business to MTS dispatch on a call or in a text - confirm the final price before work starts"
+      "description": "price is the exact number the business itself said, per call-out; left empty when the business gave no rate"
     },
     {
       "@type": "Offer",
@@ -42,10 +42,10 @@
         "@type": "UnitPriceSpecification",
         "priceCurrency": "USD",
         "unitCode": "SMI",
-        "validFrom": "2026-12-28",
-        "price": 2
+        "validFrom": "YYYY-MM-DD (the date the business said it)",
+        "price": null
       },
-      "description": "said by the business to MTS dispatch on a call or in a text - confirm the final price before work starts"
+      "description": "price is the exact number the business itself said, per mile; left empty when the business gave no rate"
     }
   ]
 }
