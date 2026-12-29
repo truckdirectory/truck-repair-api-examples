@@ -44,6 +44,24 @@ Add it as a custom connector in Claude or ChatGPT, or in any MCP client config:
 
 Also available: `https://findtrucksservice.com/mcp`.
 
+## Copy-paste examples (all tested against the live servers, Dec 2026)
+
+| File | What it does |
+|---|---|
+| [examples/curl_examples.sh](examples/curl_examples.sh) | 3 MCP calls with plain curl: I-80 exit 173 WY mobile repair, "reefer not cooling" near Dallas, place lookup |
+| [examples/python_mcp_client.py](examples/python_mcp_client.py) | Same calls from Python with `requests`, no SDK |
+| [examples/adk_agent.py](examples/adk_agent.py) | Google Agent Development Kit agent using the MCP server through `McpToolset` |
+| [examples/cursor_mcp.json](examples/cursor_mcp.json) | Cursor / any client that takes a remote MCP URL |
+| [examples/claude_desktop_config.json](examples/claude_desktop_config.json) | Claude Desktop config file (through `mcp-remote`); in Claude you can also add the URL as a custom connector |
+
+Example questions to ask an assistant once it is connected:
+1. "Find a mobile diesel mechanic near I-80 exit 173 in Wamsutter, WY."
+2. "My reefer is not cooling near Dallas, TX. Is that a roadside fix, and who is close?"
+3. "Air leak, can't build air, I-35 near Laredo TX. What should I do?"
+
+## Data spec
+[spec/](spec/): where each listing fact came from (provenance) and how rate ranges are published as schema.org `UnitPriceSpecification`.
+
 ## Related
 [Breakdown Guide app](https://github.com/truckdirectory/breakdown-guide-app) · [Open data](https://github.com/truckdirectory/commercial-truck-breakdown-guide) · [Calls study](https://github.com/truckdirectory/truck-breakdown-calls-study)
 
