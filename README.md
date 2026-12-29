@@ -1,6 +1,6 @@
 # Truck Repair Directory API and MCP examples
 
-Free, no API key. Attribution link to https://truckrepairdirectory.com/ required. Full docs: [truckrepairdirectory.com/developers](https://truckrepairdirectory.com/developers/). OpenAPI 3.1 spec: [api/v1/openapi.json](https://truckrepairdirectory.com/api/v1/openapi.json). Listings now include `from_our_calls` (truck work confirmed on a call, night answer month, rate ranges quoted to our dispatch) where we have it.
+Free, no API key. Attribution link to https://truckrepairdirectory.com/ required. Full docs: [truckrepairdirectory.com/developers](https://truckrepairdirectory.com/developers/). OpenAPI 3.1 spec: [api/v1/openapi.json](https://truckrepairdirectory.com/api/v1/openapi.json). Listings now include `from_our_calls` (truck work confirmed on a call, night answer month, exact rates the business said to our dispatch, with dates) where we have it.
 
 ## REST API
 
@@ -60,7 +60,7 @@ Example questions to ask an assistant once it is connected:
 3. "Air leak, can't build air, I-35 near Laredo TX. What should I do?"
 
 ## Data spec
-[spec/](spec/): where each listing fact came from (provenance) and how rate ranges are published as schema.org `UnitPriceSpecification`.
+[spec/](spec/): where each listing fact came from (provenance) and how vendor rates are published as schema.org `UnitPriceSpecification`.
 
 ## Benchmark
 [benchmarks/corridor_test.py](benchmarks/corridor_test.py): live test that a rural I-80 exit in Wyoming returns mechanics working along the interstate ("Dispatches from"), with a city exit as control.
