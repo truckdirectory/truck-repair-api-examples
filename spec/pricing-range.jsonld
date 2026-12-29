@@ -5,27 +5,47 @@
   "makesOffer": [
     {
       "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Truck repair labor (regular hours)" },
-      "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "minPrice": 150, "maxPrice": 175, "unitCode": "HUR", "validFrom": "2026-12-01" },
-      "description": "quoted to MTS dispatch / verified call - confirm final quote before roll-out"
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Truck repair labor (regular hours)"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "priceCurrency": "USD",
+        "unitCode": "HUR",
+        "validFrom": "2026-12-28",
+        "price": 175
+      },
+      "description": "said by the business to MTS dispatch on a call or in a text - confirm the final price before work starts"
     },
     {
       "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Truck repair labor (after hours)" },
-      "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "minPrice": 175, "maxPrice": 225, "unitCode": "HUR", "validFrom": "2026-12-01" },
-      "description": "quoted to MTS dispatch / verified call - confirm final quote before roll-out"
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Service call (call-out fee)"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "priceCurrency": "USD",
+        "validFrom": "2026-12-28",
+        "price": 75
+      },
+      "description": "said by the business to MTS dispatch on a call or in a text - confirm the final price before work starts"
     },
     {
       "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Service call (call-out fee)" },
-      "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "minPrice": 75, "maxPrice": 150, "validFrom": "2026-12-01" },
-      "description": "quoted to MTS dispatch / verified call - confirm final quote before roll-out"
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Travel charge per mile" },
-      "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "minPrice": 2, "maxPrice": 2, "unitCode": "SMI", "validFrom": "2026-12-01" },
-      "description": "quoted to MTS dispatch / verified call - confirm final quote before roll-out"
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Travel charge per mile"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "priceCurrency": "USD",
+        "unitCode": "SMI",
+        "validFrom": "2026-12-28",
+        "price": 2
+      },
+      "description": "said by the business to MTS dispatch on a call or in a text - confirm the final price before work starts"
     }
   ]
 }
