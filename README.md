@@ -2,6 +2,10 @@
 
 Free, no API key. Attribution link to https://truckrepairdirectory.com/ required. Full docs: [truckrepairdirectory.com/developers](https://truckrepairdirectory.com/developers/). OpenAPI 3.1 spec: [api/v1/openapi.json](https://truckrepairdirectory.com/api/v1/openapi.json). Listings now include `from_our_calls` (truck work confirmed on a call, night answer month, exact rates the business said to our dispatch, with dates) where we have it.
 
+## Try it live
+
+[Highway Exit & Mile Marker Lookup](https://truckdirectory.github.io/trd-exit-lookup/): free web app built on this API. Type an exit or mile marker and see the nearest listed truck repair shops. [Source code](https://github.com/truckdirectory/trd-exit-lookup).
+
 ## REST API
 
 | Endpoint | What it returns |
@@ -66,6 +70,6 @@ Example questions to ask an assistant once it is connected:
 [benchmarks/corridor_test.py](benchmarks/corridor_test.py): live test that a rural I-80 exit in Wyoming returns mechanics working along the interstate ("Dispatches from"), with a city exit as control.
 
 ## Related
-[Breakdown Guide app](https://github.com/truckdirectory/breakdown-guide-app) · [Open data](https://github.com/truckdirectory/commercial-truck-breakdown-guide) · [Calls study](https://github.com/truckdirectory/truck-breakdown-calls-study)
+[Exit lookup app](https://truckdirectory.github.io/trd-exit-lookup/) · [Google developer profile](https://g.dev/truckrepairdirectory) · [Breakdown Guide app](https://github.com/truckdirectory/breakdown-guide-app) · [Open data](https://github.com/truckdirectory/commercial-truck-breakdown-guide) · [Calls study](https://github.com/truckdirectory/truck-breakdown-calls-study)
 
 Operated by MTS Mobile Truck Repair Service LLC. MIT license for the example code.
