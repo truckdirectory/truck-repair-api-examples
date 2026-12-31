@@ -1,0 +1,51 @@
+location,type,town_in_job_record,town_lat,town_lng,returned_lat,returned_lng,miles_from_town,result
+I-40 exit 230 NM,exit,"Encino, NM",34.65118,-105.46167,34.98033,-105.45507,22.7,within 25 miles
+I-495 exit 44 VA,exit,"McLean, VA",38.93428,-77.17748,,,,not found
+I-40 exit 108 TN,exit,"Jackson, TN",35.61452,-88.81395,35.78912,-88.39175,26.6,over 25 miles
+I-84 exit 64 CT,exit,"Vernon, CT",41.81871,-72.47953,41.86692,-72.36544,6.8,within 25 miles
+I-40 exit 234 NM,exit,"Encino, NM",34.65118,-105.46167,34.97746,-105.3855,23.0,within 25 miles
+I-95 exit 9 NJ,exit,"New Brunswick, NJ",40.48622,-74.45182,,,,not found
+I-26 exit 129 SC,exit,"Swansea, SC",33.73821,-81.09787,33.75911,-80.96585,7.7,within 25 miles
+I-40 exit 80 TN,exit,"Jackson, TN",35.61452,-88.81395,35.66107,-88.85874,4.1,within 25 miles
+I-75 exit 198 OH,exit,"Perrysburg, OH",41.557,-83.62716,41.66167,-83.52167,9.1,within 25 miles
+I-77 exit 119 WV,exit,"Goldtown, WV",38.61176,-81.65291,38.75788,-81.69025,10.3,within 25 miles
+I-55 exit 233 IL,exit,"Addison, IL",41.9317,-87.98896,41.26422,-88.27362,48.4,over 25 miles
+I-75 exit 178 KY,exit,"Florence, KY",38.99895,-84.62661,38.93425,-84.64628,4.6,within 25 miles
+I-80 exit 82 NV,exit,"Lovelock, NV",40.17935,-118.47348,39.97269,-118.82572,23.5,within 25 miles
+I-65 exit 46 TN,exit,"Columbia, TN",35.61507,-87.03528,35.64395,-86.89147,8.3,within 25 miles
+I-85 exit 76 NC,exit,"Salisbury, NC",35.67097,-80.47423,35.65742,-80.45949,1.2,within 25 miles
+I-80 exit 70 IA,exit,"Anita, IA",41.44526,-94.7647,41.49569,-94.75559,3.5,within 25 miles
+I-75 exit 76 TN,exit,"Lenoir City, TN",35.7973,-84.25603,35.77679,-84.35394,5.7,within 25 miles
+I-78 exit 53 PA,exit,"Allentown, PA",40.60843,-75.49018,40.57293,-75.6159,7.0,within 25 miles
+I-40 exit 35 AR,exit,"Ozark, AR",35.48703,-93.8277,35.51195,-93.85657,2.4,within 25 miles
+I-10 exit 35A AL,exit,"Spanish Fort, AL",30.67491,-87.91527,30.63482,-87.8911,3.1,within 25 miles
+I-10 exit 637 TX,exit,"Harwood, TX",29.66579,-97.50527,29.65931,-97.50741,0.5,within 25 miles
+I-25 exit 84 WY,exit,"Wheatland, WY",42.05407,-104.95295,42.12952,-104.97279,5.3,within 25 miles
+I-80 exit 272 NE,exit,"Kearney, NE",40.69946,-99.08148,40.68573,-99.08428,1.0,within 25 miles
+I-70 exit 128 KS,exit,"WaKeeney, KS",39.02501,-99.87957,39.00892,-99.87193,1.2,within 25 miles
+I-80 exit 197 IA,exit,"Brooklyn, IA",41.73361,-92.44546,41.6978,-92.4459,2.5,within 25 miles
+I-25 exit 92 NM,exit,"Monticello, NM",35.06533,-106.44502,33.63594,-107.11954,106.0,over 25 miles
+I-94 exit 43 WI,exit,"Tomah, WI",43.97858,-90.50402,44.91057,-91.89695,94.2,over 25 miles
+I-65 exit 38 KY,exit,"Smiths Grove, KY",37.05255,-86.20776,37.04503,-86.21035,0.5,within 25 miles
+I-20 exit 80 MS,exit,"Morton, MS",32.35376,-89.65452,32.32078,-89.61211,3.4,within 25 miles
+I-95 exit 49 GA,exit,"Darien, GA",31.37023,-81.43399,31.39837,-81.45049,2.2,within 25 miles
+I-35 mile marker 102 MO,mile marker,"Eagleville, MO",40.46917,-93.98717,40.41179,-93.99596,4.0,within 25 miles
+I-10 mile marker 376 TX,mile marker,"Ozona, TX",30.71017,-101.20067,30.67868,-101.02873,10.4,within 25 miles
+I-10 mile marker 4 LA,mile marker,"Vinton, LA",30.19076,-93.58127,30.15376,-93.63835,4.3,within 25 miles
+I-35 mile marker 55 KS,mile marker,"Andover, KS",37.7139,-97.13643,37.66394,-97.019,7.3,within 25 miles
+I-80 mile marker 50 NV,mile marker,"Fernley, NV",39.60797,-119.25183,39.636,-119.19374,3.6,within 25 miles
+I-69 mile marker 25 IN,mile marker,"Anderson, IN",40.10532,-85.68025,40.11342,-85.57242,5.7,within 25 miles
+I-35 mile marker 26 KS,mile marker,"Belle Plaine, KS",37.39391,-97.28115,37.36603,-97.32246,3.0,within 25 miles
+I-71 mile marker 71 OH,mile marker,"Cincinnati, OH",39.12711,-84.51439,39.66638,-83.5186,64.9,over 25 miles
+I-76 mile marker 126 PA,mile marker,"Somerset, PA",40.00841,-79.07808,40.0346,-78.82918,13.3,within 25 miles
+I-40 mile marker 116 NC,mile marker,"Hildebran, NC",35.71402,-81.42203,35.72844,-81.47687,3.2,within 25 miles
+I-93 mile marker 6 MA,mile marker,"Braintree, MA",42.20384,-71.00215,,,,not found
+I-10 mile marker 106 TX,mile marker,"Sierra Blanca, TX",31.17457,-105.35718,31.12045,-105.36204,3.8,within 25 miles
+I-24 mile marker 21 TN,mile marker,"Pleasant View, TN",36.39422,-87.03667,36.43058,-87.0706,3.1,within 25 miles
+I-39 mile marker 80 IL,mile marker,"Paw Paw, IL",41.68892,-88.9812,41.66724,-89.05666,4.2,within 25 miles
+I-65 mile marker 26 KY,mile marker,"Bowling Green, KY",36.99032,-86.4436,36.92175,-86.32812,7.9,within 25 miles
+I-80 mile marker 205 NE,mile marker,"Brady, NE",41.02223,-100.36763,40.95351,-100.26936,7.0,within 25 miles
+I-270 mile marker 18 OH,mile marker,"South Vienna, OH",39.927,-83.61242,,,,not found
+I-80 mile marker 82 IA,mile marker,"Casey, IA",41.50499,-94.51941,41.49378,-94.52756,0.9,within 25 miles
+I-65 mile marker 69 TN,mile marker,"Franklin, TN",35.92506,-86.86889,35.96895,-86.80918,4.5,within 25 miles
+I-85 mile marker 162 GA,mile marker,"Lavonia, GA",34.43594,-83.10682,34.36009,-83.28999,11.7,within 25 miles
